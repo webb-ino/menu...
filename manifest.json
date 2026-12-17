@@ -1,0 +1,318 @@
+{
+  "mineral-water": {
+    "thumb": "/img/menu/mineral-water-320.webp",
+    "large": "/img/menu/mineral-water-800.webp"
+  },
+  "soft-drink-masala": {
+    "thumb": "/img/menu/soft-drink-masala-320.webp",
+    "large": "/img/menu/soft-drink-masala-800.webp"
+  },
+  "butter-milk": {
+    "thumb": "/img/menu/butter-milk-320.webp",
+    "large": "/img/menu/butter-milk-800.webp"
+  },
+  "red-bull": {
+    "thumb": "/img/menu/red-bull-320.webp",
+    "large": "/img/menu/red-bull-800.webp"
+  },
+  "coolbarg": {
+    "thumb": "/img/menu/coolbarg-320.webp",
+    "large": "/img/menu/coolbarg-800.webp"
+  },
+  "virgin-mojito": {
+    "thumb": "/img/menu/virgin-mojito-320.webp",
+    "large": "/img/menu/virgin-mojito-800.webp"
+  },
+  "watermelon-mojito": {
+    "thumb": "/img/menu/watermelon-mojito-320.webp",
+    "large": "/img/menu/watermelon-mojito-800.webp"
+  },
+  "strawberry-mojito": {
+    "thumb": "/img/menu/strawberry-mojito-320.webp",
+    "large": "/img/menu/strawberry-mojito-800.webp"
+  },
+  "kiwi-cooler": {
+    "thumb": "/img/menu/kiwi-cooler-320.webp",
+    "large": "/img/menu/kiwi-cooler-800.webp"
+  },
+  "green-apple-cooler": {
+    "thumb": "/img/menu/green-apple-cooler-320.webp",
+    "large": "/img/menu/green-apple-cooler-800.webp"
+  },
+  "hibiscus-cooler": {
+    "thumb": "/img/menu/hibiscus-cooler-320.webp",
+    "large": "/img/menu/hibiscus-cooler-800.webp"
+  },
+  "berry-punch": {
+    "thumb": "/img/menu/berry-punch-320.webp",
+    "large": "/img/menu/berry-punch-800.webp"
+  },
+  "blueberry-cooler": {
+    "thumb": "/img/menu/blueberry-cooler-320.webp",
+    "large": "/img/menu/blueberry-cooler-800.webp"
+  },
+  "no-tequila-shots": {
+    "thumb": "/img/menu/no-tequila-shots-320.webp",
+    "large": "/img/menu/no-tequila-shots-800.webp"
+  },
+  "pina-colada": {
+    "thumb": "/img/menu/pina-colada-320.webp",
+    "large": "/img/menu/pina-colada-800.webp"
+  },
+  "chilli-guava-shots": {
+    "thumb": "/img/menu/chilli-guava-shots-320.webp",
+    "large": "/img/menu/chilli-guava-shots-800.webp"
+  },
+  "sunset-berry": {
+    "thumb": "/img/menu/sunset-berry-320.webp",
+    "large": "/img/menu/sunset-berry-800.webp"
+  },
+  "tropical-tiger": {
+    "thumb": "/img/menu/tropical-tiger-320.webp",
+    "large": "/img/menu/tropical-tiger-800.webp"
+  },
+  "black-panther": {
+    "thumb": "/img/menu/black-panther-320.webp",
+    "large": "/img/menu/black-panther-800.webp"
+  },
+  "manchow-soup": {
+    "thumb": "/img/menu/manchow-soup-320.webp",
+    "large": "/img/menu/manchow-soup-800.webp"
+  },
+  "hot-sour-soup": {
+    "thumb": "/img/menu/hot-sour-soup-320.webp",
+    "large": "/img/menu/hot-sour-soup-800.webp"
+  },
+  "lemon-coriander-soup": {
+    "thumb": "/img/menu/lemon-coriander-soup-320.webp",
+    "large": "/img/menu/lemon-coriander-soup-800.webp"
+  },
+  "chicken-manchow-soup": {
+    "thumb": "/img/menu/chicken-manchow-soup-320.webp",
+    "large": "/img/menu/chicken-manchow-soup-800.webp"
+  },
+  "chicken-hot-sour-soup": {
+    "thumb": "/img/menu/chicken-hot-sour-soup-320.webp",
+    "large": "/img/menu/chicken-hot-sour-soup-800.webp"
+  },
+  "chicken-lemon-coriander-soup": {
+    "thumb": "/img/menu/chicken-lemon-coriander-soup-320.webp",
+    "large": "/img/menu/chicken-lemon-coriander-soup-800.webp"
+  },
+  "french-fries": {
+    "thumb": "/img/menu/french-fries-320.webp",
+    "large": "/img/menu/french-fries-800.webp"
+  },
+  "peri-peri-fries": {
+    "thumb": "/img/menu/peri-peri-fries-320.webp",
+    "large": "/img/menu/peri-peri-fries-800.webp"
+  },
+  "schezwan-fries": {
+    "thumb": "/img/menu/schezwan-fries-320.webp",
+    "large": "/img/menu/schezwan-fries-800.webp"
+  },
+  "cheese-loaded-fries": {
+    "thumb": "/img/menu/cheese-loaded-fries-320.webp",
+    "large": "/img/menu/cheese-loaded-fries-800.webp"
+  },
+  "white-sauce-pasta": {
+    "thumb": "/img/menu/white-sauce-pasta-320.webp",
+    "large": "/img/menu/white-sauce-pasta-800.webp"
+  },
+  "red-sauce-pasta": {
+    "thumb": "/img/menu/red-sauce-pasta-320.webp",
+    "large": "/img/menu/red-sauce-pasta-800.webp"
+  },
+  "pink-sauce-pasta": {
+    "thumb": "/img/menu/pink-sauce-pasta-320.webp",
+    "large": "/img/menu/pink-sauce-pasta-800.webp"
+  },
+  "chicken-white-sauce-pasta": {
+    "thumb": "/img/menu/chicken-white-sauce-pasta-320.webp",
+    "large": "/img/menu/chicken-white-sauce-pasta-800.webp"
+  },
+  "chicken-red-sauce-pasta": {
+    "thumb": "/img/menu/chicken-red-sauce-pasta-320.webp",
+    "large": "/img/menu/chicken-red-sauce-pasta-800.webp"
+  },
+  "chicken-pink-sauce-pasta": {
+    "thumb": "/img/menu/chicken-pink-sauce-pasta-320.webp",
+    "large": "/img/menu/chicken-pink-sauce-pasta-800.webp"
+  },
+  "chinese-bhel": {
+    "thumb": "/img/menu/chinese-bhel-320.webp",
+    "large": "/img/menu/chinese-bhel-800.webp"
+  },
+  "crispy-corn": {
+    "thumb": "/img/menu/crispy-corn-320.webp",
+    "large": "/img/menu/crispy-corn-800.webp"
+  },
+  "baby-corn-chilly": {
+    "thumb": "/img/menu/baby-corn-chilly-320.webp",
+    "large": "/img/menu/baby-corn-chilly-800.webp"
+  },
+  "dragon-paneer": {
+    "thumb": "/img/menu/dragon-paneer-320.webp",
+    "large": "/img/menu/dragon-paneer-800.webp"
+  },
+  "garlic-paneer": {
+    "thumb": "/img/menu/garlic-paneer-320.webp",
+    "large": "/img/menu/garlic-paneer-800.webp"
+  },
+  "paneer-chilli": {
+    "thumb": "/img/menu/paneer-chilli-320.webp",
+    "large": "/img/menu/paneer-chilli-800.webp"
+  },
+  "paneer-65": {
+    "thumb": "/img/menu/paneer-65-320.webp",
+    "large": "/img/menu/paneer-65-800.webp"
+  },
+  "mushroom-salt-pepper": {
+    "thumb": "/img/menu/mushroom-salt-pepper-320.webp",
+    "large": "/img/menu/mushroom-salt-pepper-800.webp"
+  },
+  "honey-chilly-potato": {
+    "thumb": "/img/menu/honey-chilly-potato-320.webp",
+    "large": "/img/menu/honey-chilly-potato-800.webp"
+  },
+  "veg-lollipop": {
+    "thumb": "/img/menu/veg-lollipop-320.webp",
+    "large": "/img/menu/veg-lollipop-800.webp"
+  },
+  "chicken-pops": {
+    "thumb": "/img/menu/chicken-pops-320.webp",
+    "large": "/img/menu/chicken-pops-800.webp"
+  },
+  "chicken-roast": {
+    "thumb": "/img/menu/chicken-roast-320.webp",
+    "large": "/img/menu/chicken-roast-800.webp"
+  },
+  "chicken-cornflakes": {
+    "thumb": "/img/menu/chicken-cornflakes-320.webp",
+    "large": "/img/menu/chicken-cornflakes-800.webp"
+  },
+  "grilled-chicken": {
+    "thumb": "/img/menu/grilled-chicken-320.webp",
+    "large": "/img/menu/grilled-chicken-800.webp"
+  },
+  "chicken-pakoda": {
+    "thumb": "/img/menu/chicken-pakoda-320.webp",
+    "large": "/img/menu/chicken-pakoda-800.webp"
+  },
+  "veg-fried-rice": {
+    "thumb": "/img/menu/veg-fried-rice-320.webp",
+    "large": "/img/menu/veg-fried-rice-800.webp"
+  },
+  "chilli-garlic-fried-rice": {
+    "thumb": "/img/menu/chilli-garlic-fried-rice-320.webp",
+    "large": "/img/menu/chilli-garlic-fried-rice-800.webp"
+  },
+  "burn-garlic-rice": {
+    "thumb": "/img/menu/burn-garlic-rice-320.webp",
+    "large": "/img/menu/burn-garlic-rice-800.webp"
+  },
+  "schezwan-fried-rice": {
+    "thumb": "/img/menu/schezwan-fried-rice-320.webp",
+    "large": "/img/menu/schezwan-fried-rice-800.webp"
+  },
+  "triple-schezwan-fried-rice": {
+    "thumb": "/img/menu/triple-schezwan-fried-rice-320.webp",
+    "large": "/img/menu/triple-schezwan-fried-rice-800.webp"
+  },
+  "chicken-fried-rice": {
+    "thumb": "/img/menu/chicken-fried-rice-320.webp",
+    "large": "/img/menu/chicken-fried-rice-800.webp"
+  },
+  "chicken-garlic-fried-rice": {
+    "thumb": "/img/menu/chicken-garlic-fried-rice-320.webp",
+    "large": "/img/menu/chicken-garlic-fried-rice-800.webp"
+  },
+  "chicken-burn-garlic-rice": {
+    "thumb": "/img/menu/chicken-burn-garlic-rice-320.webp",
+    "large": "/img/menu/chicken-burn-garlic-rice-800.webp"
+  },
+  "chicken-schezwan-fried-rice": {
+    "thumb": "/img/menu/chicken-schezwan-fried-rice-320.webp",
+    "large": "/img/menu/chicken-schezwan-fried-rice-800.webp"
+  },
+  "chicken-triple-schezwan-fried-rice": {
+    "thumb": "/img/menu/chicken-triple-schezwan-fried-rice-320.webp",
+    "large": "/img/menu/chicken-triple-schezwan-fried-rice-800.webp"
+  },
+  "veg-noodles": {
+    "thumb": "/img/menu/veg-noodles-320.webp",
+    "large": "/img/menu/veg-noodles-800.webp"
+  },
+  "chilli-garlic-noodles": {
+    "thumb": "/img/menu/chilli-garlic-noodles-320.webp",
+    "large": "/img/menu/chilli-garlic-noodles-800.webp"
+  },
+  "burn-garlic-noodles": {
+    "thumb": "/img/menu/burn-garlic-noodles-320.webp",
+    "large": "/img/menu/burn-garlic-noodles-800.webp"
+  },
+  "schezwan-fried-noodles": {
+    "thumb": "/img/menu/schezwan-fried-noodles-320.webp",
+    "large": "/img/menu/schezwan-fried-noodles-800.webp"
+  },
+  "chicken-noodles": {
+    "thumb": "/img/menu/chicken-noodles-320.webp",
+    "large": "/img/menu/chicken-noodles-800.webp"
+  },
+  "chicken-chilli-garlic-noodles": {
+    "thumb": "/img/menu/chicken-chilli-garlic-noodles-320.webp",
+    "large": "/img/menu/chicken-chilli-garlic-noodles-800.webp"
+  },
+  "chicken-burn-garlic-noodles": {
+    "thumb": "/img/menu/chicken-burn-garlic-noodles-320.webp",
+    "large": "/img/menu/chicken-burn-garlic-noodles-800.webp"
+  },
+  "chicken-schezwan-fried-noodles": {
+    "thumb": "/img/menu/chicken-schezwan-fried-noodles-320.webp",
+    "large": "/img/menu/chicken-schezwan-fried-noodles-800.webp"
+  },
+  "paneer-chilli-gravy": {
+    "thumb": "/img/menu/paneer-chilli-gravy-320.webp",
+    "large": "/img/menu/paneer-chilli-gravy-800.webp"
+  },
+  "paneer-hot-garlic-sauce": {
+    "thumb": "/img/menu/paneer-hot-garlic-sauce-320.webp",
+    "large": "/img/menu/paneer-hot-garlic-sauce-800.webp"
+  },
+  "paneer-manchurian-gravy": {
+    "thumb": "/img/menu/paneer-manchurian-gravy-320.webp",
+    "large": "/img/menu/paneer-manchurian-gravy-800.webp"
+  },
+  "chicken-chilli-gravy": {
+    "thumb": "/img/menu/chicken-chilli-gravy-320.webp",
+    "large": "/img/menu/chicken-chilli-gravy-800.webp"
+  },
+  "chicken-hot-garlic-sauce": {
+    "thumb": "/img/menu/chicken-hot-garlic-sauce-320.webp",
+    "large": "/img/menu/chicken-hot-garlic-sauce-800.webp"
+  },
+  "chicken-manchurian-gravy": {
+    "thumb": "/img/menu/chicken-manchurian-gravy-320.webp",
+    "large": "/img/menu/chicken-manchurian-gravy-800.webp"
+  },
+  "ice-cream": {
+    "thumb": "/img/menu/ice-cream-320.webp",
+    "large": "/img/menu/ice-cream-800.webp"
+  },
+  "brownie-with-ice-cream": {
+    "thumb": "/img/menu/brownie-with-ice-cream-320.webp",
+    "large": "/img/menu/brownie-with-ice-cream-800.webp"
+  },
+  "hot-sizzling-brownie": {
+    "thumb": "/img/menu/hot-sizzling-brownie-320.webp",
+    "large": "/img/menu/hot-sizzling-brownie-800.webp"
+  },
+  "gulab-jamun": {
+    "thumb": "/img/menu/gulab-jamun-320.webp",
+    "large": "/img/menu/gulab-jamun-800.webp"
+  },
+  "fried-icecream": {
+    "thumb": "/img/menu/fried-icecream-320.webp",
+    "large": "/img/menu/fried-icecream-800.webp"
+  }
+}
