@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nature’s Cafe, Mopka: Menu</title>
+<link rel="stylesheet" href="assets/system-theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600&family=Fraunces:wght@600&display=swap">
+<style>
+:root{--bg:var(--p-bg);--card:var(--p-surface);--ink:var(--p-ink);--mut:var(--p-muted);--line:var(--p-border);--g:var(--p-accent);--on:var(--p-accent-ink);--gl:var(--p-action);--amb:var(--p-accent);--red:#a8382a;--grn:#2e7d32;box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 175px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--font-text);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:640px;margin:0 auto;padding-bottom:100px}
+.top{background:var(--bg);color:var(--ink);padding:16px 16px 12px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}.brand h1{font:var(--display-weight) 18px/1 var(--font-display);margin:0;letter-spacing:.05em;text-transform:uppercase;color:var(--g)}
+.brand p{margin:2px 0 0;font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:var(--r-btn);padding:8px 16px;display:inline-flex;align-items:center;justify-content:center;transition:all var(--dur) var(--ease)}
+button:active:not(:disabled){transform:scale(.96)}
+button.pri{background:var(--gl);color:var(--on);border-color:var(--gl);font-weight:600}
+.sticky{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;padding:10px 16px;border-bottom:1px solid var(--line)}
+input,textarea{font:inherit;width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);color:var(--ink);transition:border-color var(--dur);font-size:16px}
+input:focus{outline:none;border-color:var(--g)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{white-space:nowrap;border-radius:999px;padding:5px 14px;font-size:14px;background:var(--card);border:1px solid var(--line)}
+.chips button.on{background:var(--g);color:var(--on);border-color:var(--g)}
+h2{font:var(--display-weight) 22px/1.2 var(--font-display);margin:24px 16px 8px;color:var(--g)}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 16px 8px}
+.it{display:flex;flex-direction:column;gap:8px;padding:8px;background:var(--card);border:1.5px solid #CDD6C9;border-radius:16px;cursor:pointer}
+.tmb-w{width:100%;aspect-ratio:1;border-radius:11px;border:1.5px solid var(--line);background:#E8E2D4;position:relative;overflow:hidden}
+.tmb{width:100%;height:100%;object-fit:cover;display:block}
+.fb{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--g);color:#fff;font:600 34px var(--font-display)}
+.nm-w{flex:1;padding:0 4px}
+.nm{font-weight:600;font-size:15px;line-height:1.25}
+.pr{color:var(--mut);font-size:14px}
+.qty{display:flex;align-items:center;justify-content:space-between;min-width:112px;height:38px;background:var(--p-bg);border:1.5px solid var(--g);border-radius:var(--r-btn)}
+.qty button{border:0;background:none;padding:0 16px;height:100%;font-size:18px;color:var(--g)}
+.qty b{text-align:center;font-size:14px}
+.add{min-width:84px;height:38px;font-weight:600;color:var(--g);border:1.5px solid var(--g);background:var(--card)}
+.it .qty,.it .add{width:100%}
+.bar{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15;transform:translateY(100px);opacity:0;transition:all .4s var(--ease);pointer-events:none}
+.bar.show{transform:none;opacity:1;pointer-events:auto}
+.bar button{width:100%;justify-content:space-between;padding:14px 20px;box-shadow:0 8px 24px rgba(36,73,47,0.2)}
+.sh{position:fixed;inset:0;background:rgba(28,40,30,0.4);backdrop-filter:blur(4px);z-index:20;display:flex;align-items:flex-end;justify-content:center;animation:fade .3s var(--ease)}
+@keyframes fade{from{opacity:0}}
+.sh>div{background:var(--bg);width:100%;max-width:640px;max-height:92%;overflow-y:auto;border-radius:24px 24px 0 0;padding:24px 16px calc(24px + env(safe-area-inset-bottom,0px));position:relative;animation:slide .4s var(--ease)}
+@keyframes slide{from{transform:translateY(100%)}}
+.close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,0.05);border:0;padding:0;z-index:2}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-of-type{border:0}
+.tl{position:relative;--h:64px;--p:0;padding:4px 0}
+.tl-line{position:absolute;left:13px;top:18px;width:2px;height:calc(var(--h)*3);background:var(--line);border-radius:2px;overflow:hidden}
+.tl-fill{display:block;width:100%;height:100%;background:var(--g);transform-origin:top;transform:scaleY(var(--p));transition:transform .6s var(--ease)}
+.tl-dot,.tl-run{position:absolute;left:14px;top:18px;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--g);z-index:0;transform:translateY(calc(var(--h)*3*var(--p)));transition:transform .6s var(--ease)}
+.tl-dot{animation:tlpulse 2s infinite}.tl.fin .tl-dot,.tl.fin .tl-run{display:none}
+.tl-run{width:6px;height:6px;margin:-3px 0 0 -3px;animation:tlrun 1.6s ease-in-out infinite}
+@keyframes tlrun{0%{transform:translateY(calc(var(--h)*3*var(--p)));opacity:0}20%,80%{opacity:.7}100%{transform:translateY(calc(var(--h)*3*var(--p) + var(--h)));opacity:0}}
+@keyframes tlpulse{0%{box-shadow:0 0 0 0 rgba(36,73,47,.4)}70%{box-shadow:0 0 0 14px rgba(36,73,47,0)}100%{box-shadow:0 0 0 0 rgba(36,73,47,0)}}
+.tl-s{display:flex;gap:14px;height:var(--h);align-items:flex-start;position:relative;z-index:1}
+.tl-ring{width:28px;height:28px;box-sizing:border-box;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--mut);display:grid;place-items:center;flex:none;transition:background .3s,border-color .3s,color .3s}
+.tl-ring svg{width:15px;height:15px}.tl-ring .ck{display:none}
+.tl-s.done .tl-ring{background:var(--g);border-color:var(--g);color:#fff}.tl-s.done .ic{display:none}.tl-s.done .ck{display:block}
+.tl-s.cur .tl-ring{border-color:var(--g);color:var(--g)}
+.tl-s b{display:block;font-size:15px;line-height:28px;color:var(--mut)}.tl-s small{color:var(--mut);font-size:13px}
+.tl-s.done b,.tl-s.cur b{color:var(--g)}
+.track-msg{margin-top:16px;text-align:center;font-size:14px;min-height:1.4em}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.tl-dot{animation:none}.tl-run{display:none}.tl-fill,.tl-dot,.tl-ring,.sh,.sh>div{transition:none;animation:none}}
+.det-img{width:100%;aspect-ratio:1;border-radius:16px;object-fit:cover;margin-bottom:16px;background:#E8E2D4}
+.dot-o{position:absolute;top:6px;right:6px;z-index:2;background:#fff;padding:2px;border-radius:5px;box-sizing:content-box}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import{getFirestore,collection,addDoc,doc,onSnapshot,serverTimestamp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const app=initializeApp({
+  apiKey:"AIzaSyDBt-TV4u8jJClK9wFbSfFymgQAqiCJeGE",
+  authDomain:"cafe-menu-289b7.firebaseapp.com",
+  projectId:"cafe-menu-289b7",
+  storageBucket:"cafe-menu-289b7.firebasestorage.app",
+  messagingSenderId:"675538504432",
+  appId:"1:675538504432:web:36bae4b397dd7999cd9035"
+});
+const db=getFirestore(app);
+
+const CAFE='Nature’s Cafe';
+const D=`Beverages
+Mineral Water|20||img/menu/mineral-water-320.webp
+Soft Drink / Masala|40||img/menu/soft-drink-masala-320.webp
+Butter Milk|60||img/menu/butter-milk-320.webp
+Red Bull|180||img/menu/red-bull-320.webp
+Coolbarg|150||img/menu/coolbarg-320.webp
+Mocktails
+Virgin Mojito|120||img/menu/virgin-mojito-320.webp
+Watermelon Mojito|120||img/menu/watermelon-mojito-320.webp
+Strawberry Mojito|120||img/menu/strawberry-mojito-320.webp
+Kiwi Cooler|130||img/menu/kiwi-cooler-320.webp
+Green Apple Cooler|90||img/menu/green-apple-cooler-320.webp
+Hibiscus Cooler|90||img/menu/hibiscus-cooler-320.webp
+Berry Punch|190||img/menu/berry-punch-320.webp
+Blueberry Cooler|90||img/menu/blueberry-cooler-320.webp
+No Tequila (Shots)|220||img/menu/no-tequila-shots-320.webp
+Pina Colada|169||img/menu/pina-colada-320.webp
+Chilli Guava (Shots)|220||img/menu/chilli-guava-shots-320.webp
+Sunset Berry|140||img/menu/sunset-berry-320.webp
+Tropical Tiger|160||img/menu/tropical-tiger-320.webp
+Black Panther|160||img/menu/black-panther-320.webp
+Soups
+Manchow Soup|120|v|img/menu/manchow-soup-320.webp
+Hot & Sour Soup|110|v|img/menu/hot-sour-soup-320.webp
+Lemon Coriander Soup|110|v|img/menu/lemon-coriander-soup-320.webp
+Chicken Manchow Soup|140|n|img/menu/chicken-manchow-soup-320.webp
+Chicken Hot & Sour Soup|130|n|img/menu/chicken-hot-sour-soup-320.webp
+Chicken Lemon Coriander Soup|130|n|img/menu/chicken-lemon-coriander-soup-320.webp
+Fries
+French Fries|60||img/menu/french-fries-320.webp
+Peri Peri Fries|80||img/menu/peri-peri-fries-320.webp
+Schezwan Fries|90||img/menu/schezwan-fries-320.webp
+Cheese Loaded Fries|110||img/menu/cheese-loaded-fries-320.webp
+Pasta
+White Sauce Pasta|180|v|img/menu/white-sauce-pasta-320.webp
+Red Sauce Pasta|160|v|img/menu/red-sauce-pasta-320.webp
+Pink Sauce Pasta|180|v|img/menu/pink-sauce-pasta-320.webp
+Chicken White Sauce Pasta|210|n|img/menu/chicken-white-sauce-pasta-320.webp
+Chicken Red Sauce Pasta|190|n|img/menu/chicken-red-sauce-pasta-320.webp
+Chicken Pink Sauce Pasta|210|n|img/menu/chicken-pink-sauce-pasta-320.webp
+Chinese Appetizers
+Chinese Bhel|120|v|img/menu/chinese-bhel-320.webp
+Crispy Corn|160|v|img/menu/crispy-corn-320.webp
+Baby Corn Chilly|180|v|img/menu/baby-corn-chilly-320.webp
+Dragon Paneer|200|v|img/menu/dragon-paneer-320.webp
+Garlic Paneer|200|v|img/menu/garlic-paneer-320.webp
+Paneer Chilli|180|v|img/menu/paneer-chilli-320.webp
+Paneer 65|180|v|img/menu/paneer-65-320.webp
+Mushroom Salt & Pepper|180|v|img/menu/mushroom-salt-pepper-320.webp
+Honey Chilly Potato|160|v|img/menu/honey-chilly-potato-320.webp
+Veg Lollipop|180|v|img/menu/veg-lollipop-320.webp
+Chicken Pops|180|n|img/menu/chicken-pops-320.webp
+Chicken Roast|160|n|img/menu/chicken-roast-320.webp
+Chicken Cornflakes|180|n|img/menu/chicken-cornflakes-320.webp
+Grilled Chicken|220|n|img/menu/grilled-chicken-320.webp
+Chicken Pakoda|180|n|img/menu/chicken-pakoda-320.webp
+Rice
+Veg Fried Rice|120|v|img/menu/veg-fried-rice-320.webp
+Chilli Garlic Fried Rice|130|v|img/menu/chilli-garlic-fried-rice-320.webp
+Burn Garlic Rice|130|v|img/menu/burn-garlic-rice-320.webp
+Schezwan Fried Rice|130|v|img/menu/schezwan-fried-rice-320.webp
+Triple Schezwan Fried Rice|180|v|img/menu/triple-schezwan-fried-rice-320.webp
+Chicken Fried Rice|150|n|img/menu/chicken-fried-rice-320.webp
+Chicken Garlic Fried Rice|150|n|img/menu/chicken-garlic-fried-rice-320.webp
+Chicken Burn Garlic Rice|150|n|img/menu/chicken-burn-garlic-rice-320.webp
+Chicken Schezwan Fried Rice|160|n|img/menu/chicken-schezwan-fried-rice-320.webp
+Chicken Triple Schezwan Fried Rice|220|n|img/menu/chicken-triple-schezwan-fried-rice-320.webp
+Noodles
+Veg Noodles|110|v|img/menu/veg-noodles-320.webp
+Chilli Garlic Noodles|120|v|img/menu/chilli-garlic-noodles-320.webp
+Burn Garlic Noodles|130|v|img/menu/burn-garlic-noodles-320.webp
+Schezwan Fried Noodles|130|v|img/menu/schezwan-fried-noodles-320.webp
+Chicken Noodles|150|n|img/menu/chicken-noodles-320.webp
+Chicken Chilli Garlic Noodles|150|n|img/menu/chicken-chilli-garlic-noodles-320.webp
+Chicken Burn Garlic Noodles|150|n|img/menu/chicken-burn-garlic-noodles-320.webp
+Chicken Schezwan Fried Noodles|150|n|img/menu/chicken-schezwan-fried-noodles-320.webp
+Gravy Favourites
+Paneer Chilli Gravy|220|v|img/menu/paneer-chilli-gravy-320.webp
+Paneer Hot Garlic Sauce|220|v|img/menu/paneer-hot-garlic-sauce-320.webp
+Paneer Manchurian Gravy|210|v|img/menu/paneer-manchurian-gravy-320.webp
+Chicken Chilli Gravy|280|n|img/menu/chicken-chilli-gravy-320.webp
+Chicken Hot Garlic Sauce|280|n|img/menu/chicken-hot-garlic-sauce-320.webp
+Chicken Manchurian Gravy|280|n|img/menu/chicken-manchurian-gravy-320.webp
+Desserts
+Ice Cream|60||img/menu/ice-cream-320.webp
+Brownie with Ice-Cream|110||img/menu/brownie-with-ice-cream-320.webp
+Hot Sizzling Brownie|140||img/menu/hot-sizzling-brownie-320.webp
+Gulab Jamun|40||img/menu/gulab-jamun-320.webp
+Fried Icecream|110||img/menu/fried-icecream-320.webp`;
+
+const cats=[],all={},priceByName={};
+D.split('\n').forEach(l=>{if(l.includes('|')){const[n,p,t,u]=l.split('|'),c=cats[cats.length-1],s=n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''),o={id:cats.length-1+'_'+c.items.length,n,p:+p,t:t||'',u:(u||'').trim(),s};c.items.push(o);all[o.id]=o;priceByName[n]=+p}else cats.push({n:l,items:[]})});
+
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const rs=n=>n?'₹'+n:'';
+const STAGENAMES=['Order placed','Preparing','Ready','Delivered'];
+const STEPS=['New','Preparing','Ready','Served'];
+const HELP=['The kitchen has your order','Your order is being prepared','Your order is ready','Enjoy your meal!'];
+const ICONS=[
+`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>`,
+`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="13" r="6"/><path d="M16 13h6"/></svg>`,
+`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 8V6"/></svg>`,
+`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>`
+];
+const CHECK=`<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>`;
+const LOGO=`<svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 38A19 19 0 0 1 43 38"/><path d="M24 11c-8 4-9 14 0 22 9-8 8-18 0-22z" fill="currentColor" stroke="none"/><path d="M24 17v16" stroke="var(--g)" stroke-width="1.5"/></svg>`;
+
+let cart={},fl='all',q='',me=null,tbl='',orderSub=null,delivered=false;
+try{me=localStorage.getItem('nc_me')}catch(e){}
+const T=new URLSearchParams(location.search).get('table');
+if(T&&/^\d{1,3}$/.test(T))tbl=T;
+
+const total=()=>Object.keys(cart).reduce((s,k)=>s+all[k].p*cart[k],0);
+const count=()=>Object.keys(cart).reduce((s,k)=>s+cart[k],0);
+const placedAt=ts=>{
+  if(!ts||!ts.toDate)return '';
+  try{return new Date(ts.toDate()).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}catch(e){return ''}
+};
+
+const fb=n=>{const d=document.createElement('div');d.className='fb';d.textContent=(n||'?')[0];return d};
+const big=u=>u.replace(/-320\.webp$/,'-800.webp');
+function wireImgs(root){root.querySelectorAll('img.tmb').forEach(im=>{const f=()=>im.replaceWith(fb(im.alt));im.addEventListener('error',f,{once:true});if(im.complete&&!im.naturalWidth)f()})}
+
+function menu(){
+  $('#app').innerHTML=`<div class="top"><div class="brand">${LOGO}<div><h1>Nature’s Cafe</h1><p>${tbl?'Table '+E(tbl):'Mopka · Order Online'}</p></div></div><button id="ob">My Order</button></div>
+  <div class="sticky"><input id="q" type="search" aria-label="Search the menu" placeholder="Search for food..." value="${E(q)}"><div class="chips" id="f"></div><div class="chips" id="cc"></div></div>
+  <div id="list"></div><div id="bar" class="bar"></div><div id="sh"></div>`;
+  $('#q').oninput=e=>{q=e.target.value;list()};
+  $('#f').innerHTML=[['all','All'],['v','Veg'],['n','Non-veg']].map(([k,t])=>`<button data-f="${k}" class="${fl===k?'on':''}">${t}</button>`).join('');
+  $('#f').onclick=e=>{const k=e.target.dataset.f;if(k){fl=k;[...$('#f').children].forEach(b=>b.classList.toggle('on',b.dataset.f===k));list()}};
+  $('#cc').innerHTML=cats.map((c,i)=>`<button data-c="${i}">${E(c.n)}</button>`).join('');
+  $('#cc').onclick=e=>{const b=e.target.closest('[data-c]');if(b){const h=$('#c'+b.dataset.c);if(h)h.scrollIntoView({behavior:'smooth',block:'start'})}};
+  $('#ob').onclick=status;
+  $('#list').onclick=e=>{
+    const it=e.target.closest('.it'),btn=e.target.closest('[data-a]');
+    if(btn){const id=btn.dataset.id,a=btn.dataset.a;updateQty(id,a==='+'?1:-1);return}
+    if(it)itemDetail(it.dataset.id);
+  };
+  list();bar();
+}
+
+function updateQty(id,delta){
+  cart[id]=Math.max(0,(cart[id]||0)+delta);if(!cart[id])delete cart[id];
+  const row=$(`[data-row="${id}"]`);if(row)row.innerHTML=renderStepper(all[id]);
+  bar();
+}
+
+function renderStepper(o){
+  const q=cart[o.id];
+  return q?`<span class="qty"><button data-a="-" aria-label="Remove one" data-id="${o.id}">−</button><b>${q}</b><button data-a="+" aria-label="Add one" data-id="${o.id}">+</button></span>`:`<button class="add" data-a="+" data-id="${o.id}">Add</button>`;
+}
+
+function list(){
+  const s=q.trim().toLowerCase();let h='';
+  cats.forEach((c,i)=>{
+    const its=c.items.filter(o=>o.n.toLowerCase().includes(s)&&(fl==='all'||(fl==='v'&&o.t!=='n')||(fl==='n'&&o.t==='n')));
+    if(!its.length)return;
+    h+=`<h2 id="c${i}">${E(c.n)}</h2><div class="g">`+its.map(o=>`<div class="it" data-id="${o.id}"><div class="tmb-w">${o.t?`<span class="dot-o dot-${o.t==='v'?'veg':'nonveg'}"></span>`:''}<img class="tmb" src="${E(o.u)}" alt="${E(o.n)}" loading="lazy" decoding="async" width="160" height="160"></div><div class="nm-w"><div class="nm">${E(o.n)}</div><div class="pr">₹${o.p}</div></div><div data-row="${o.id}">${renderStepper(o)}</div></div>`).join('')+'</div>';
+  });
+  $('#list').innerHTML=h||'<p class="note">No items found.</p>';wireImgs($('#list'));
+}
+
+function bar(){
+  const n=count(),b=$('#bar');
+  if(n){b.innerHTML=`<button class="pri" id="vc"><span>${n} ${n===1?'item':'items'} in cart</span><span>₹${total()} · View Cart</span></button>`;$('#vc').onclick=cartSheet}
+  b.classList.toggle('show',n>0);
+}
+
+function sheet(html){
+  if(orderSub){orderSub();orderSub=null}
+  $('#sh').innerHTML=`<div class="sh" id="bg"><div role="dialog" aria-modal="true" aria-label="Order details"><button class="close" data-close aria-label="Close">×</button>${html}</div></div>`;
+  $('#bg').onclick=e=>{if(e.target.id==='bg'||e.target.closest('[data-close]'))closeSheet()};
+  const f=$('#bg [data-close]');if(f)f.focus();
+}
+function closeSheet(){
+  if(orderSub){orderSub();orderSub=null}
+  if(delivered){try{localStorage.removeItem('nc_me')}catch(e){}me=null;delivered=false}
+  $('#sh').innerHTML='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sh')&&$('#sh').innerHTML)closeSheet()});
+
+function itemDetail(id){
+  const o=all[id];
+  sheet(`<img class="det-img" src="${E(big(o.u))}" alt="${E(o.n)}" onerror="this.onerror=null;this.src='${E(o.u)}'">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0">${E(o.n)}</h2><p class="pr">₹${o.p}${o.t?' · '+(o.t==='v'?'Vegetarian':'Non-vegetarian'):''}</p></div><div data-row="${o.id}">${renderStepper(o)}</div></div>`);
+}
+
+function cartSheet(){
+  const ks=Object.keys(cart);
+  if(!ks.length){closeSheet();return}
+  sheet(`<h2 style="margin:0 0 12px">Review Order</h2>${ks.map(k=>`<div class="row"><span>${cart[k]} × ${E(all[k].n)}</span><span>₹${all[k].p*cart[k]}</span></div>`).join('')}
+  <div class="row" style="border-top:2px solid var(--line);margin-top:8px;padding-top:12px"><b>Total Amount</b><b>₹${total()}</b></div>
+  <label for="tb">Table Number</label><input id="tb" type="text" inputmode="numeric" maxlength="10" pattern="[0-9]*" value="${E(tbl)}" placeholder="1, 2, 3...">
+  <label for="nm2">Your Name (Optional)</label><input id="nm2" placeholder="To identify your order">
+  <label for="nt">Instructions for Chef</label><textarea id="nt" rows="2" placeholder="Spicy, extra dips..."></textarea>
+  <p class="pr" style="margin:12px 0 0">Pay at the counter after your meal.</p><div id="ce" style="color:var(--red);font-size:14px;margin:10px 0"></div>
+  <button class="pri" id="po" style="width:100%;margin-top:24px;padding:14px;font-size:16px">Place Order · ₹${total()}</button>`);
+  $('#po').onclick=async()=>{
+    const t=$('#tb').value.trim();if(!t){$('#ce').textContent='Please enter table number';return}
+    const b=$('#po');b.disabled=true;b.textContent='Sending order...';
+    try{
+      const r=await addDoc(collection(db,'orders'),{table:t,name:$('#nm2').value.trim(),note:$('#nt').value.trim(),items:ks.map(k=>({n:all[k].n,q:cart[k]})),total:total(),status:'New',createdAt:serverTimestamp()});
+      me=r.id;try{localStorage.setItem('nc_me',me)}catch(e){}cart={};menu();status();
+    }catch(e){$('#ce').textContent='Error placing order. Please try again.';b.disabled=false;b.textContent='Place Order';}
+  };
+}
+
+function status(){
+  if(!me){sheet('<h2 style="margin:0">My Order</h2><p class="pr">You haven’t ordered anything yet.</p><button class="pri" data-close style="width:100%;margin-top:12px">Browse Menu</button>');return}
+  sheet(`<h2 style="margin:0 0 4px">Order #${me.slice(-4).toUpperCase()}</h2><p class="pr" id="tl-head" style="margin:0 0 16px"> </p>
+  <div class="tl" id="tl"><div class="tl-line"><i class="tl-fill"></i></div><b class="tl-dot"></b><b class="tl-run"></b>${STAGENAMES.map((n,j)=>`<div class="tl-s"><span class="tl-ring">${ICONS[j]}${CHECK}</span><div><b>${n}</b><small>${HELP[j]}</small></div></div>`).join('')}</div>
+  <div id="tl-items" style="margin-top:8px"></div><p class="track-msg" id="tl-msg" role="status" aria-live="polite"></p>`);
+  orderSub=onSnapshot(doc(db,'orders',me),s=>{
+    const tl=$('#tl');if(!tl)return;
+    if(!s.exists()){me=null;try{localStorage.removeItem('nc_me')}catch(e){}sheet('<h2 style="margin:0">My Order</h2><p class="pr">This order could not be found.</p><button class="pri" data-close style="width:100%;margin-top:12px">Browse Menu</button>');return}
+    const o=s.data(),stage=Math.max(0,STEPS.indexOf(o.status));
+    tl.style.setProperty('--p',stage/3);tl.classList.toggle('fin',stage===3);
+    tl.querySelectorAll('.tl-s').forEach((el,j)=>{el.classList.toggle('done',stage===3||j<stage);el.classList.toggle('cur',stage<3&&j===stage)});
+    $('#tl-head').textContent='Table '+o.table+' · Placed '+placedAt(o.createdAt)+' · Total ₹'+o.total;
+    $('#tl-items').innerHTML=(o.items||[]).map(x=>`<div class="row"><span>${E(x.q)} × ${E(x.n)}</span><span>${priceByName[x.n]!=null?'₹'+x.q*priceByName[x.n]:''}</span></div>`).join('');
+    $('#tl-msg').textContent=stage===3?'Delivered. Enjoy your meal! Please pay at the counter.':'We’ll update this page as your order moves along.';
+    if(stage===3){delivered=true;if(orderSub){orderSub();orderSub=null}}
+  },()=>{const m=$('#tl-msg');if(m)m.textContent='Connection lost. Retrying…'});
+}
+menu();
+</script>
+</body>
+</html>

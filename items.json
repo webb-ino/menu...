@@ -1,0 +1,716 @@
+{
+  "project": "Nature's Cafe",
+  "items": [
+    {
+      "name": "Mineral Water",
+      "category": "Beverages",
+      "type": "",
+      "slug": "mineral-water",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/mineral-water-320.webp"
+    },
+    {
+      "name": "Soft Drink / Masala",
+      "category": "Beverages",
+      "type": "",
+      "slug": "soft-drink-masala",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/soft-drink-masala-320.webp"
+    },
+    {
+      "name": "Butter Milk",
+      "category": "Beverages",
+      "type": "",
+      "slug": "butter-milk",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/butter-milk-320.webp"
+    },
+    {
+      "name": "Red Bull",
+      "category": "Beverages",
+      "type": "",
+      "slug": "red-bull",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/red-bull-320.webp"
+    },
+    {
+      "name": "Coolbarg",
+      "category": "Beverages",
+      "type": "",
+      "slug": "coolbarg",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/coolbarg-320.webp"
+    },
+    {
+      "name": "Virgin Mojito",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "virgin-mojito",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/virgin-mojito-320.webp"
+    },
+    {
+      "name": "Watermelon Mojito",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "watermelon-mojito",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/watermelon-mojito-320.webp"
+    },
+    {
+      "name": "Strawberry Mojito",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "strawberry-mojito",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/strawberry-mojito-320.webp"
+    },
+    {
+      "name": "Kiwi Cooler",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "kiwi-cooler",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/kiwi-cooler-320.webp"
+    },
+    {
+      "name": "Green Apple Cooler",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "green-apple-cooler",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/green-apple-cooler-320.webp"
+    },
+    {
+      "name": "Hibiscus Cooler",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "hibiscus-cooler",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/hibiscus-cooler-320.webp"
+    },
+    {
+      "name": "Berry Punch",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "berry-punch",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/berry-punch-320.webp"
+    },
+    {
+      "name": "Blueberry Cooler",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "blueberry-cooler",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/blueberry-cooler-320.webp"
+    },
+    {
+      "name": "No Tequila (Shots)",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "no-tequila-shots",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/no-tequila-shots-320.webp"
+    },
+    {
+      "name": "Pina Colada",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "pina-colada",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/pina-colada-320.webp"
+    },
+    {
+      "name": "Chilli Guava (Shots)",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "chilli-guava-shots",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chilli-guava-shots-320.webp"
+    },
+    {
+      "name": "Sunset Berry",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "sunset-berry",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/sunset-berry-320.webp"
+    },
+    {
+      "name": "Tropical Tiger",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "tropical-tiger",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/tropical-tiger-320.webp"
+    },
+    {
+      "name": "Black Panther",
+      "category": "Mocktails",
+      "type": "",
+      "slug": "black-panther",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/black-panther-320.webp"
+    },
+    {
+      "name": "Manchow Soup",
+      "category": "Soups",
+      "type": "v",
+      "slug": "manchow-soup",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/manchow-soup-320.webp"
+    },
+    {
+      "name": "Hot & Sour Soup",
+      "category": "Soups",
+      "type": "v",
+      "slug": "hot-sour-soup",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/hot-sour-soup-320.webp"
+    },
+    {
+      "name": "Lemon Coriander Soup",
+      "category": "Soups",
+      "type": "v",
+      "slug": "lemon-coriander-soup",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/lemon-coriander-soup-320.webp"
+    },
+    {
+      "name": "Chicken Manchow Soup",
+      "category": "Soups",
+      "type": "n",
+      "slug": "chicken-manchow-soup",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-manchow-soup-320.webp"
+    },
+    {
+      "name": "Chicken Hot & Sour Soup",
+      "category": "Soups",
+      "type": "n",
+      "slug": "chicken-hot-sour-soup",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-hot-sour-soup-320.webp"
+    },
+    {
+      "name": "Chicken Lemon Coriander Soup",
+      "category": "Soups",
+      "type": "n",
+      "slug": "chicken-lemon-coriander-soup",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-lemon-coriander-soup-320.webp"
+    },
+    {
+      "name": "French Fries",
+      "category": "Fries",
+      "type": "",
+      "slug": "french-fries",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/french-fries-320.webp"
+    },
+    {
+      "name": "Peri Peri Fries",
+      "category": "Fries",
+      "type": "",
+      "slug": "peri-peri-fries",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/peri-peri-fries-320.webp"
+    },
+    {
+      "name": "Schezwan Fries",
+      "category": "Fries",
+      "type": "",
+      "slug": "schezwan-fries",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/schezwan-fries-320.webp"
+    },
+    {
+      "name": "Cheese Loaded Fries",
+      "category": "Fries",
+      "type": "",
+      "slug": "cheese-loaded-fries",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/cheese-loaded-fries-320.webp"
+    },
+    {
+      "name": "White Sauce Pasta",
+      "category": "Pasta",
+      "type": "v",
+      "slug": "white-sauce-pasta",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/white-sauce-pasta-320.webp"
+    },
+    {
+      "name": "Red Sauce Pasta",
+      "category": "Pasta",
+      "type": "v",
+      "slug": "red-sauce-pasta",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/red-sauce-pasta-320.webp"
+    },
+    {
+      "name": "Pink Sauce Pasta",
+      "category": "Pasta",
+      "type": "v",
+      "slug": "pink-sauce-pasta",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/pink-sauce-pasta-320.webp"
+    },
+    {
+      "name": "Chicken White Sauce Pasta",
+      "category": "Pasta",
+      "type": "n",
+      "slug": "chicken-white-sauce-pasta",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-white-sauce-pasta-320.webp"
+    },
+    {
+      "name": "Chicken Red Sauce Pasta",
+      "category": "Pasta",
+      "type": "n",
+      "slug": "chicken-red-sauce-pasta",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-red-sauce-pasta-320.webp"
+    },
+    {
+      "name": "Chicken Pink Sauce Pasta",
+      "category": "Pasta",
+      "type": "n",
+      "slug": "chicken-pink-sauce-pasta",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-pink-sauce-pasta-320.webp"
+    },
+    {
+      "name": "Chinese Bhel",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "chinese-bhel",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chinese-bhel-320.webp"
+    },
+    {
+      "name": "Crispy Corn",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "crispy-corn",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/crispy-corn-320.webp"
+    },
+    {
+      "name": "Baby Corn Chilly",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "baby-corn-chilly",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/baby-corn-chilly-320.webp"
+    },
+    {
+      "name": "Dragon Paneer",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "dragon-paneer",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/dragon-paneer-320.webp"
+    },
+    {
+      "name": "Garlic Paneer",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "garlic-paneer",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/garlic-paneer-320.webp"
+    },
+    {
+      "name": "Paneer Chilli",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "paneer-chilli",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/paneer-chilli-320.webp"
+    },
+    {
+      "name": "Paneer 65",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "paneer-65",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/paneer-65-320.webp"
+    },
+    {
+      "name": "Mushroom Salt & Pepper",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "mushroom-salt-pepper",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/mushroom-salt-pepper-320.webp"
+    },
+    {
+      "name": "Honey Chilly Potato",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "honey-chilly-potato",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/honey-chilly-potato-320.webp"
+    },
+    {
+      "name": "Veg Lollipop",
+      "category": "Chinese Appetizers",
+      "type": "v",
+      "slug": "veg-lollipop",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/veg-lollipop-320.webp"
+    },
+    {
+      "name": "Chicken Pops",
+      "category": "Chinese Appetizers",
+      "type": "n",
+      "slug": "chicken-pops",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-pops-320.webp"
+    },
+    {
+      "name": "Chicken Roast",
+      "category": "Chinese Appetizers",
+      "type": "n",
+      "slug": "chicken-roast",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-roast-320.webp"
+    },
+    {
+      "name": "Chicken Cornflakes",
+      "category": "Chinese Appetizers",
+      "type": "n",
+      "slug": "chicken-cornflakes",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-cornflakes-320.webp"
+    },
+    {
+      "name": "Grilled Chicken",
+      "category": "Chinese Appetizers",
+      "type": "n",
+      "slug": "grilled-chicken",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/grilled-chicken-320.webp"
+    },
+    {
+      "name": "Chicken Pakoda",
+      "category": "Chinese Appetizers",
+      "type": "n",
+      "slug": "chicken-pakoda",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-pakoda-320.webp"
+    },
+    {
+      "name": "Veg Fried Rice",
+      "category": "Rice",
+      "type": "v",
+      "slug": "veg-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/veg-fried-rice-320.webp"
+    },
+    {
+      "name": "Chilli Garlic Fried Rice",
+      "category": "Rice",
+      "type": "v",
+      "slug": "chilli-garlic-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chilli-garlic-fried-rice-320.webp"
+    },
+    {
+      "name": "Burn Garlic Rice",
+      "category": "Rice",
+      "type": "v",
+      "slug": "burn-garlic-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/burn-garlic-rice-320.webp"
+    },
+    {
+      "name": "Schezwan Fried Rice",
+      "category": "Rice",
+      "type": "v",
+      "slug": "schezwan-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/schezwan-fried-rice-320.webp"
+    },
+    {
+      "name": "Triple Schezwan Fried Rice",
+      "category": "Rice",
+      "type": "v",
+      "slug": "triple-schezwan-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/triple-schezwan-fried-rice-320.webp"
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "category": "Rice",
+      "type": "n",
+      "slug": "chicken-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-fried-rice-320.webp"
+    },
+    {
+      "name": "Chicken Garlic Fried Rice",
+      "category": "Rice",
+      "type": "n",
+      "slug": "chicken-garlic-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-garlic-fried-rice-320.webp"
+    },
+    {
+      "name": "Chicken Burn Garlic Rice",
+      "category": "Rice",
+      "type": "n",
+      "slug": "chicken-burn-garlic-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-burn-garlic-rice-320.webp"
+    },
+    {
+      "name": "Chicken Schezwan Fried Rice",
+      "category": "Rice",
+      "type": "n",
+      "slug": "chicken-schezwan-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-schezwan-fried-rice-320.webp"
+    },
+    {
+      "name": "Chicken Triple Schezwan Fried Rice",
+      "category": "Rice",
+      "type": "n",
+      "slug": "chicken-triple-schezwan-fried-rice",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-triple-schezwan-fried-rice-320.webp"
+    },
+    {
+      "name": "Veg Noodles",
+      "category": "Noodles",
+      "type": "v",
+      "slug": "veg-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/veg-noodles-320.webp"
+    },
+    {
+      "name": "Chilli Garlic Noodles",
+      "category": "Noodles",
+      "type": "v",
+      "slug": "chilli-garlic-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chilli-garlic-noodles-320.webp"
+    },
+    {
+      "name": "Burn Garlic Noodles",
+      "category": "Noodles",
+      "type": "v",
+      "slug": "burn-garlic-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/burn-garlic-noodles-320.webp"
+    },
+    {
+      "name": "Schezwan Fried Noodles",
+      "category": "Noodles",
+      "type": "v",
+      "slug": "schezwan-fried-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/schezwan-fried-noodles-320.webp"
+    },
+    {
+      "name": "Chicken Noodles",
+      "category": "Noodles",
+      "type": "n",
+      "slug": "chicken-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-noodles-320.webp"
+    },
+    {
+      "name": "Chicken Chilli Garlic Noodles",
+      "category": "Noodles",
+      "type": "n",
+      "slug": "chicken-chilli-garlic-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-chilli-garlic-noodles-320.webp"
+    },
+    {
+      "name": "Chicken Burn Garlic Noodles",
+      "category": "Noodles",
+      "type": "n",
+      "slug": "chicken-burn-garlic-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-burn-garlic-noodles-320.webp"
+    },
+    {
+      "name": "Chicken Schezwan Fried Noodles",
+      "category": "Noodles",
+      "type": "n",
+      "slug": "chicken-schezwan-fried-noodles",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-schezwan-fried-noodles-320.webp"
+    },
+    {
+      "name": "Paneer Chilli Gravy",
+      "category": "Gravy Favourites",
+      "type": "v",
+      "slug": "paneer-chilli-gravy",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/paneer-chilli-gravy-320.webp"
+    },
+    {
+      "name": "Paneer Hot Garlic Sauce",
+      "category": "Gravy Favourites",
+      "type": "v",
+      "slug": "paneer-hot-garlic-sauce",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/paneer-hot-garlic-sauce-320.webp"
+    },
+    {
+      "name": "Paneer Manchurian Gravy",
+      "category": "Gravy Favourites",
+      "type": "v",
+      "slug": "paneer-manchurian-gravy",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/paneer-manchurian-gravy-320.webp"
+    },
+    {
+      "name": "Chicken Chilli Gravy",
+      "category": "Gravy Favourites",
+      "type": "n",
+      "slug": "chicken-chilli-gravy",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-chilli-gravy-320.webp"
+    },
+    {
+      "name": "Chicken Hot Garlic Sauce",
+      "category": "Gravy Favourites",
+      "type": "n",
+      "slug": "chicken-hot-garlic-sauce",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-hot-garlic-sauce-320.webp"
+    },
+    {
+      "name": "Chicken Manchurian Gravy",
+      "category": "Gravy Favourites",
+      "type": "n",
+      "slug": "chicken-manchurian-gravy",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/chicken-manchurian-gravy-320.webp"
+    },
+    {
+      "name": "Ice Cream",
+      "category": "Desserts",
+      "type": "",
+      "slug": "ice-cream",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/ice-cream-320.webp"
+    },
+    {
+      "name": "Brownie with Ice-Cream",
+      "category": "Desserts",
+      "type": "",
+      "slug": "brownie-with-ice-cream",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/brownie-with-ice-cream-320.webp"
+    },
+    {
+      "name": "Hot Sizzling Brownie",
+      "category": "Desserts",
+      "type": "",
+      "slug": "hot-sizzling-brownie",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/hot-sizzling-brownie-320.webp"
+    },
+    {
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "type": "",
+      "slug": "gulab-jamun",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/gulab-jamun-320.webp"
+    },
+    {
+      "name": "Fried Icecream",
+      "category": "Desserts",
+      "type": "",
+      "slug": "fried-icecream",
+      "source": "original illustration (scripts/make_illustrations.py)",
+      "quality": "illustration",
+      "image": "public/img/menu/fried-icecream-320.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "waiter",
+  "version": "1.0.0",
+  "description": "Nature's Cafe live-ordering app. A warm, botanical-themed web interface for cafe orders using Firestore.",
+  "main": "index.js",
+  "scripts": {
+    "images": "node scripts/optimize-images.mjs",
+    "verify": "node scripts/verify-coverage.mjs"
+  },
+  "keywords": [
+    "firebase",
+    "cafe",
+    "ordering",
+    "firestore"
+  ],
+  "author": "Nature's Cafe",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

@@ -1,0 +1,52 @@
+:root {
+  /* Soft White Botanical Palette */
+  --p-bg: #F9F8F5;
+  --p-surface: #FEFDFB;
+  --p-ink: #1C281E;
+  --p-muted: #5C6B5E;
+  --p-border: #E8E2D4;
+  --p-accent: #24492f;
+  --p-accent-ink: #ffffff;
+  --p-action: #24492f;
+  --p-action-ink: #ffffff;
+
+  /* Typography: Serif display + Clean sans body */
+  --font-display: "Vollkorn", "Fraunces", Georgia, serif;
+  --font-text: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --display-weight: 600;
+  --display-tracking: -0.015em;
+
+  /* Radius System (Soft Botanical) */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-btn: 12px;
+
+  /* Controls */
+  --btn-h: 46px;
+  --btn-h-sm: 38px;
+
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --dur: 220ms;
+
+  color-scheme: light;
+}
+
+/* Custom Extensions for Nature's Cafe Live Ordering */
+.dot-veg {
+  width: 14px; height: 14px; border: 2px solid #2e7d32; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; flex: none;
+}
+.dot-veg::after {
+  content: ""; width: 6px; height: 6px; border-radius: 50%; background: #2e7d32;
+}
+.dot-nonveg {
+  width: 14px; height: 14px; border: 2px solid #a8382a; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; flex: none;
+}
+.dot-nonveg::after {
+  content: ""; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 7px solid #a8382a;
+}
+
+.badge-count {
+  display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--p-accent-ink); color: var(--p-action); font-size: 12px; font-weight: 700;
+}
